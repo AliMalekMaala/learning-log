@@ -10,3 +10,4 @@ git add , git commit , git diff , git status , git log , git log --oneline....
 تعلمت كتير اشياء مهمه ومنها كيف اتعامل مع المستودع على
 git and github 
 git repo create , git remote -v , git clone , git push , git pull 
+git restore لحتى نلغي اي تعديل صار على الملف بدون مانعملو commit

@@ -11,3 +11,10 @@ git add , git commit , git diff , git status , git log , git log --oneline....
 git and github 
 git repo create , git remote -v , git clone , git push , git pull 
 git restore لحتى نلغي اي تعديل صار على الملف بدون مانعملو commit
+
+## ي3
+كان هاليوم مليء بالامور الجديدة يلي تعلمتها 
+مثل التعامل مع الملفات السرية وكيف يتم اخفاءها عن المستخدمين بشكل عامل لانها تحتوي معلومات مهمةوسرية مخصصة للاستخدام من قبل مني فقط متل : 
+.env , .gitignore
+كمان التعامل مع المفردات يلي بتطلع عند التنفيذ الاوامر مثل التعديلات من عدة نسخ من المشروع والمزامنه مثل ال 
+behind , ahead 

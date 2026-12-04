@@ -51,3 +51,8 @@ Issues
 - git للتعامل مع الجهاز يلي عم اشتغل عليه
 والاهم من ذلك هو انو صار عنا حجر الاساسي لمشروعنا 
 [mihakk](https://github.com/AliMalekMaala/mihakk)
+
+**وين علقت** 
+انا اليوم ب امر الحفظ بدلت بين حرفين بعملية الحفظ لل `commit` 
+- -c instead of -m that's was wrong 
+
